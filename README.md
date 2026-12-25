@@ -33,7 +33,7 @@ The dataset includes information such as:
 ## Tools Used
 
 - Microsoft Excel
-- MySQL
+- MSSQL
 - Power BI
 
 ---
